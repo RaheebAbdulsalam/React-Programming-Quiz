@@ -1,18 +1,9 @@
 import { createContext, useReducer } from "react";
 import questions from "../data";
-<<<<<<< HEAD
-=======
-import { shuffleAnswers } from "../helpers";
->>>>>>> feature/rendering-answers
 
 const initialState = {
   currentQuestionIndex: 0,
   questions,
-<<<<<<< HEAD
-=======
-  showResults: false,
-  answers: shuffleAnswers(questions[0]),
->>>>>>> feature/rendering-answers
 };
 
 const reducer = (state, action) => {

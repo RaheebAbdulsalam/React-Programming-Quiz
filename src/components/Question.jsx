@@ -5,10 +5,7 @@ import { QuizContext } from "../contexts/quiz";
 const Question = ({ questions }) => {
   const [quizState] = useContext(QuizContext);
   const currentQuestion = quizState.questions[quizState.currentQuestionIndex];
-<<<<<<< HEAD
-=======
   console.log("currentQuestion", currentQuestion);
->>>>>>> feature/rendering-answers
   return (
     <div>
       <div className="question">{currentQuestion.question}</div>

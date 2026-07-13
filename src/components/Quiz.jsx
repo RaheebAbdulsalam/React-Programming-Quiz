@@ -7,19 +7,6 @@ const Quiz = () => {
   console.log("quizState", quizState);
   return (
     <div className="quiz">
-<<<<<<< HEAD
-      <div>
-        <div className="score">
-          Question {quizState.currentQuestionIndex + 1}/
-          {quizState.questions.length}
-        </div>
-        <Question />
-        <div
-          className="next-button"
-          onClick={() => dispatch({ type: "NEXT_QUESTION" })}
-        >
-          Next question
-=======
       {quizState.showResults && (
         <div className="results">
           <div className="congratulations">Congratulations</div>
@@ -33,7 +20,6 @@ const Quiz = () => {
           >
             Restart
           </div>
->>>>>>> feature/rendering-answers
         </div>
       )}
       {!quizState.showResults && (
