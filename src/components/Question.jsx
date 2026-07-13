@@ -5,14 +5,17 @@ import { QuizContext } from "../contexts/quiz";
 const Question = ({ questions }) => {
   const [quizState] = useContext(QuizContext);
   const currentQuestion = quizState.questions[quizState.currentQuestionIndex];
+<<<<<<< HEAD
+=======
+  console.log("currentQuestion", currentQuestion);
+>>>>>>> feature/rendering-answers
   return (
     <div>
       <div className="question">{currentQuestion.question}</div>
       <div className="answers">
-        <Answer />
-        <Answer />
-        <Answer />
-        <Answer />
+        {quizState.answers.map((answer, index) => (
+          <Answer answerText={answer} key={index} />
+        ))}
       </div>
     </div>
   );
