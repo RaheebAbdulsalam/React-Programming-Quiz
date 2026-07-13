@@ -1,5 +1,6 @@
 import { createContext, useReducer } from "react";
 import questions from "../data";
+import { shuffleAnswers } from "../helpers";
 
 const initialState = {
   currentQuestionIndex: 0,
